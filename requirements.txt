@@ -5,3 +5,6 @@ scipy
 scikit-learn
 pandas
 matplotlib
+silero-vad
+kokoro-onnx
+soundfile
