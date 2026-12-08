@@ -1,0 +1,7 @@
+category,examples,accuracy
+complete,4,0.75
+hesitation,4,1.0
+incomplete,4,1.0
+paraphrased_complete,4,0.25
+quiet_complete,4,0.75
+skipped_beginning,2,1.0

@@ -17,7 +17,7 @@ class SpeechRecognizer:
         print("Loading Whisper model...")
 
         self.model = WhisperModel(
-            "tiny.en",
+            "base.en",
             device="cpu",
             compute_type="int8"
         )
@@ -124,7 +124,7 @@ class SpeechRecognizer:
         block_duration = block_size / SAMPLE_RATE
 
         audio_blocks = []
-        pre_roll = deque(maxlen=12)
+        pre_roll = deque(maxlen=24)
 
         speech_started = False
         silence_time = 0
@@ -202,7 +202,7 @@ class SpeechRecognizer:
         segments, info = self.model.transcribe(
             audio,
             language="en",
-            beam_size=1,
+            beam_size=5,
             condition_on_previous_text=False,
             temperature=0.0
         )

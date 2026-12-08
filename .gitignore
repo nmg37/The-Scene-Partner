@@ -7,3 +7,15 @@ __pycache__/
 .cache/
 models/kokoro/
 data/audio_cache/
+data/chatterbox_test.wav
+src/*.backup
+src/*.before_*
+src/*.playback_backup
+src/continuousvoice.py
+add_regenerate.py
+data/qwentest*.wav
+data/clonetest*.wav
+data/voiceexperiments/
+data/euphoria.txt
+data/training/realcues_backup.csv
+src/chatterboxvoice.py

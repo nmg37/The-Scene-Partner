@@ -1,0 +1,1 @@
+line_id,expected_text,spoken_text,label,category,source,split,full_similarity,ending_similarity,word_coverage,length_ratio,final_word_match,ending_phrase_present,ending_word_coverage,ordered_word_similarity,prefix_similarity,Rule-based_prediction,Rule-based_correct,Logistic_prediction,Logistic_correct,MLP_prediction,MLP_correct,MLP_probability

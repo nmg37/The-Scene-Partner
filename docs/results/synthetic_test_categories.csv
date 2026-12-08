@@ -1,0 +1,11 @@
+category,examples,rule_accuracy,logistic_accuracy,mlp_accuracy
+complete,9,1.0,1.0,1.0
+false_cue,25,1.0,1.0,1.0
+filler,41,0.975609756097561,1.0,1.0
+hesitation,39,0.8205128205128205,1.0,1.0
+incomplete,59,0.8305084745762712,1.0,1.0
+missing_word,26,0.9615384615384616,1.0,1.0
+repeated_word,22,1.0,1.0,1.0
+silence,9,1.0,1.0,1.0
+skipped_beginning,34,0.8235294117647058,1.0,1.0
+unrelated,33,1.0,1.0,1.0
