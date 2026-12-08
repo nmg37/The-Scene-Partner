@@ -349,6 +349,10 @@ Paraphrased dialogue remains particularly challenging.
 Future work could investigate semantic embeddings in
 addition to lexical similarity features.
 
+Still, the voice is slightly robotics, so future work
+can be done on making the voice sound significantly more
+natural.
+
 Independent expressive speech generation can also produce
 inconsistent speaker identities across dialogue lines.
 Reference conditioning and continuous generation were
