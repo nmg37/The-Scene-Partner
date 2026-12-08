@@ -396,11 +396,41 @@ technologies to interactive performance.
 
 - Qwen3-TTS Technical Report (2026).
   https://arxiv.org/abs/2601.15621
+  
+## Existing Scene Reading Technologies
+There are several existing applications designed to help
+actors prepare for auditions and learn their lines.
+However, many existing approaches still require a
+significant amount of preparation from the actor or
+limit the actor's ability to experiment with their
+performance.
 
-Unlike general-purpose speech transcription and speech
-synthesis systems, this project focuses on determining
-when scripted dialogue is sufficiently complete to
-advance an interactive scene.
+For example, coldRead requires actors to record dialogue
+before using its cue recognition functionality. This
+can be particularly time consuming when preparing for
+multiple auditions with relatively short deadlines.
+
+Other apps, including certain playback modes in
+Script Rehearser, rely on predetermined time intervals
+between lines rather than actively determining when the
+actor has finished speaking.
+
+This makes it difficult for actors to experiment with
+pacing, dramatic pauses, and emotional choices because
+they are essentially adjusting their performance to
+accommodate the technology rather than having the
+technology accommodate their performance.
+
+### Related Applications
+
+- coldRead
+  https://apps.apple.com/us/app/coldread/id1264354117
+
+- Script Rehearser
+  https://apps.apple.com/us/app/script-rehearser/id1441908800
+
+- ActOnCue
+  https://actoncue.com/app
 
 ## Video Links
 
